@@ -1,0 +1,56 @@
+# 🍽️ Fusion Gourmet – Landing Page
+
+## 📌 Project Description
+
+Fusion Gourmet is a modern landing page designed to promote a high-end gastronomic festival focused on culinary innovation and fine dining experiences. The website aims to attract food enthusiasts by showcasing exclusive events, chefs, and immersive tasting sessions.
+
+## 🚀 Technologies Used
+
+* HTML5
+* CSS3
+* Flexbox & Grid Layout
+* Responsive Design (Media Queries)
+
+## 📂 Project Structure
+
+```
+/project
+│
+├── index.html
+├── style.css
+└── img/
+    ├── hero.jpg
+    ├── img1.jpg
+    ├── img2.jpg
+    └── img3.jpg
+```
+
+## 📱 Responsive Design
+
+The website was developed using a mobile-first approach. Media queries were implemented to adapt the layout for larger screens (above 1024px), reorganizing content using Flexbox and Grid to ensure an optimal user experience on both mobile and desktop devices.
+
+## 🎨 Features
+
+* Semantic HTML5 structure (`header`, `main`, `section`, `article`, `footer`)
+* Elegant and modern UI design inspired by gourmet aesthetics
+* Image gallery with high-quality visuals
+* Event schedule section with detailed descriptions
+* Consistent color palette using CSS variables
+* Google Fonts integration for improved typography
+
+## ▶️ How to Run the Project
+
+1. Download or clone the repository
+2. Open the project folder
+3. Open `index.html` in your browser
+   or use **Live Server** in VS Code
+
+## 📸 Preview
+
+Landing page showcasing a gourmet festival with a premium visual experience, combining food, beverages, and elegant design elements.
+
+---
+
+## 👨‍💻 Author
+
+Developed as a frontend project focused on responsive design and UI/UX principles.
